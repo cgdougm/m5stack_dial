@@ -1,0 +1,28 @@
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.claude/
+.clang_complete
+.gcc-flags.json
+*.log
+
+# OS junk
+Thumbs.db
+desktop.ini
+ehthumbs.db
+.DS_Store
+
+# Editor backups & swap files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+
+# Auto-generated IDE index files (PIO regenerates these)
+compile_commands.json
+.cache/
+
+# Real WiFi creds — keep out of git
+include/secrets.h
