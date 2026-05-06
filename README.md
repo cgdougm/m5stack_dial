@@ -6,6 +6,31 @@ color field warm from cyan to red as the clock runs down.
 
 ![Five seconds left, palette warm](docs/images/timer.jpg)
 
+## Quick start
+
+1. **Install VS Code** and the **PlatformIO IDE** extension (first install
+   downloads its own toolchain — give it a few minutes).
+2. **Clone & open** the project:
+   ```sh
+   git clone https://github.com/cgdougm/m5stack_dial.git
+   ```
+   Then `File → Open Folder…` in VS Code and pick the cloned directory.
+3. **Add your WiFi credentials**:
+   ```sh
+   cp include/secrets.h.example include/secrets.h
+   ```
+   Edit `include/secrets.h` and fill in your SSID and password.
+4. *(Optional)* **Set your timezone** in `src/main.cpp` — search for
+   `LOCAL_TZ` near the top. Default is US Pacific.
+5. **Plug the M5Dial in** via a USB-C **data** cable. (Charge-only
+   cables won't enumerate.)
+6. In the PlatformIO toolbar at the bottom of VS Code, click **→**
+   (Upload). First build downloads the ESP32-S3 toolchain and the
+   `M5Dial` library — subsequent builds are fast.
+7. After flashing, click **🔌** (Serial Monitor) to see boot/NTP logs.
+
+That's it. Twist the dial to set a time, press the encoder to start.
+
 ## What it does
 
 - **Idle** — shows the current time of day (NTP-synced, falls back to the
